@@ -1,0 +1,36 @@
+name: friend
+description: "RTC Friend App — connected to rtc_backend."
+publish_to: 'none'
+version: 1.0.0+1
+
+environment:
+  sdk: ^3.10.8
+
+dependencies:
+  flutter:
+    sdk: flutter
+  cupertino_icons: ^1.0.8
+
+  # Networking
+  http: ^1.2.2
+  web_socket_channel: ^3.0.1
+
+  # Storage
+  shared_preferences: ^2.3.4
+
+  # State management
+  provider: ^6.1.2
+
+  # WebRTC
+  flutter_webrtc: ^1.3.1
+
+  # Utilities
+  intl: ^0.19.0
+
+dev_dependencies:
+  flutter_test:
+    sdk: flutter
+  flutter_lints: ^6.0.0
+
+flutter:
+  uses-material-design: true
